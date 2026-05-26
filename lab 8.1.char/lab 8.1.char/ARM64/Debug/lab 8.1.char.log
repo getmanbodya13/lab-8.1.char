@@ -1,0 +1,7 @@
+﻿  lab 8.1.char.cpp
+C:\Users\Admin\Documents\Гетьман Богдан лабораторні\lab 8.1.char\lab 8.1.char\lab 8.1.char.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+      C:\Users\Admin\Documents\Гетьман Богдан лабораторні\lab 8.1.char\lab 8.1.char\lab 8.1.char.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+C:\Users\Admin\Documents\Гетьман Богдан лабораторні\lab 8.1.char\lab 8.1.char\lab 8.1.char.cpp(30,18): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  lab 8.1.char.vcxproj -> C:\Users\Admin\Documents\Гетьман Богдан лабораторні\lab 8.1.char\ARM64\Debug\lab 8.1.char.exe
